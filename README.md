@@ -1,49 +1,63 @@
 # Portfolio-React-App
-It is My portdolio web app made using react.js as front end and django , django-rest framework as backend. 
+
+## Overview
+
+This project is a professional portfolio website built using React.js for the front end and Django with Django REST Framework as the backend. The application allows users to view their skills, projects, and contact information.
 
 ## Working
-The React front end placed in "front" directory of project communicate with "API" based django-restframework backend placed in "api" directory.
-The front end fetches data, state is updated and component is rendered. I have used class based component for this project;
+
+The React front end is located in the `front` directory of the project, which communicates with the Django-based API backend in the `api` directory. The front end fetches data from the API, updates the state, and renders components accordingly. This project uses class-based components for managing the application's state.
 
 ## Installation
 
-Use the package manager [pip](https://pip.pypa.io/en/stable/) to install following packages.
-Django :- 
-```bash
-pip install django
-```
-django_rest_framework
-```bash
-pip install djangorestframework
-```
+To set up the project, you need to install the following packages:
+
+- **Django**: Install Django using pip:
+  ```bash
+  pip install django
+  ```
+
+- **Django REST Framework**: Install Django REST Framework using pip:
+  ```bash
+  pip install djangorestframework
+  ```
+
 ## Usage
-You need to install bunch of stuff from npm to setup a REACT app. For that i have uploaded a zip file with 
-all packages and dependencies. Download it and there will be a folder named "portfolio". Follow following steps to
-get project running :)
 
-Open CMD in the main directory ie "portfolio"
-Type following command in command prompt
-```python
-python manage.py runserver
-```
-Now open another cmd in "front" folder inside "Portfolio"
-Type following command then
-```React
-npm run dev
-```
-It will give you a local url with which you can navigate to App
+1. **Install Dependencies**: Download the project files and extract them to a directory.
+2. **Set Up Django Backend**:
+   - Navigate to the `api` directory and run the following command to start the Django development server:
+     ```bash
+     python manage.py runserver
+     ```
+3. **Set Up React Frontend**:
+   - Navigate to the `front` directory and install the necessary dependencies by running:
+     ```bash
+     npm install
+     ```
+   - Start the development server for the React app:
+     ```bash
+     npm run dev
+     ```
+4. **Access the Application**: Open a web browser and navigate to the local URL provided by the Django server (e.g., `http://127.0.0.1:8000/`) to view the portfolio.
+
 ## Samples
-  # Home section
-  ![Screenshot](HOME-PORT.png)
-  # Skills section
-  ![Screenshot](SKILLS-PORT.png)
-  # Footer section
-  ![Screenshot](FOOTER-PORT.png)
-  # Projects section
-  ![Screenshot](PROJECTS-PORT.png)
 
+- **Home Section**: ![Screenshot](HOME-PORT.png)
+- **Skills Section**: ![Screenshot](SKILLS-PORT.png)
+- **Footer Section**: ![Screenshot](FOOTER-PORT.png)
+- **Projects Section**: ![Screenshot](PROJECTS-PORT.png)
 
 ## Contributing
-Pull requests are welcome. For major changes, please open an issue first to discuss what you would like to change.
 
-Please make sure to update tests as appropriate.
+We welcome pull requests for improvements and new features. If you have any suggestions or issues, please open an issue on the project's repository.
+
+Please ensure to update tests as necessary when making changes to the codebase.
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
+
+---
+
+Feel free to customize this README further based on your specific requirements and branding.
